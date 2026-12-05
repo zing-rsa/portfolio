@@ -33,3 +33,11 @@ bun run db:push`     # Push schema directly (dev only)
 bun run db:seed`     # Seed admin user + sample projects
 bun run db:studio`   # Open Drizzle Studio
 ```
+
+# deployments
+
+### Dev: 
+- Push to main
+
+### Prod
+- Cut a new github release
