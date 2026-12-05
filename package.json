@@ -20,7 +20,7 @@
     "bcryptjs": "2.4.3",
     "drizzle-orm": "0.45.2",
     "jose": "5.9.6",
-    "next": "16.3.8",
+    "next": "16.4.6",
     "postgres": "3.4.9",
     "react": "19.2.7",
     "react-dom": "19.2.7",
@@ -34,14 +34,14 @@
     "autoprefixer": "10.5.2",
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
-    "eslint-config-next": "16.3.8",
-    "postcss": "8.5.16",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.34",
     "tailwindcss": "3.4.17",
     "typescript": "5.9.3"
   },
   "overrides": {
-    "postcss": "8.5.16",
+    "postcss": "8.5.34",
     "esbuild": "0.28.1",
-    "sharp": "0.35.4"
+    "sharp": "0.35.6"
   }
 }

@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- deps: install with bun (lockfile-faithful) ----
-FROM oven/bun:1.3.10 AS deps
+FROM oven/bun:1.4.5 AS deps
 WORKDIR /app
 COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
@@ -12,7 +12,7 @@ RUN bun install --frozen-lockfile
 # Node image and copy in the Bun binary purely to bundle the migrator below.
 FROM node:24-slim AS build
 WORKDIR /app
-COPY --from=oven/bun:1.3.10 /usr/local/bin/bun /usr/local/bin/bun
+COPY --from=oven/bun:1.4.5 /usr/local/bin/bun /usr/local/bin/bun
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # DATABASE_URL is not needed at build time (the app is force-dynamic), but
